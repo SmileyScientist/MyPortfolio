@@ -196,9 +196,9 @@ world+=wash(P('M19380 566V330L19830 232 20285 330V566Z','#c3c9ad','#859984',3)+P
 world+=T(19830,296,'A MOMENT TO CREATE',25);
 world+=wash(glass(19446,386,132,86)+line('M19512 386v86m-66 -43h132','#e2ddc1',2)+R(19448,518,130,12,'#a4876f','#806c5d',3)+line('M19460 530v32m108 -32v32','#8a7562',4));
 world+='<g id="artStation" class="mechanism" role="button" tabindex="-1" aria-label="Add a painted landscape to the easel">'+line('M19642 387l-28 174m28 -174 93 174m-93 -174v174','#938068',5)+R(19599,402,159,115,'#f1e5c7','#ad9b7d',3)+'<g id="artPaint" opacity="0">'+R(19607,410,143,99,'#b3ced1','none')+P('M19607 482q30 -38 61 -9t82 -11v47h-143Z','#92ae92')+P('M19607 495q48 -22 86 -9t57 -8v31h-143Z','#d3bc91')+oval(19720,430,13,13,'#e9cb8e')+'</g>'+R(19596,518,165,9,'#b69b7a','#897c66',3)+'<rect class="hit" x="19586" y="390" width="182" height="147" rx="10" fill="transparent"/></g>';
-world+=T(19679,574,'MAKE SOMETHING',12);
+
 world+='<g id="tileStation" class="mechanism" role="button" tabindex="-1" aria-label="Arrange a playful abstract pattern">'+R(19805,489,217,15,'#a88d73','#88745f',3)+line('M19820 504v58m186 -58v58','#8a7562',4)+R(19835,403,157,77,'#f2e5c5','#a79a7b',4)+[0,1,2,3,4,5].map((j)=>'<rect class="patternTile" x="'+(19848+(j%3)*45)+'" y="'+(414+Math.floor(j/3)*29)+'" width="34" height="22" rx="3" fill="'+['#97b3a1','#d4ad8a','#a8c2be','#b89987','#98ad91','#d9cc9a'][j]+'"/>').join('')+'<rect class="hit" x="19822" y="394" width="184" height="100" rx="10" fill="transparent"/></g>';
-world+=T(19915,574,'PLAY WITH IDEAS',12);
+
 world+='</g>';
 // CHAPTER EIGHT — balloon ride to the next horizon.
 world+=wash(R(20530,584,244,17,'#baaa8b','#9b8d73',2)+R(20568,478,9,105,'#998c71','#7d8269',2)+P('M20578 478l71 9 -71 21Z','#bd9276'));
@@ -217,7 +217,7 @@ $('world').innerHTML=world;
 $('destination1').append($('waitingHelmet'));$('waitingHelmet').setAttribute('transform','translate(1432 490)');
 $('destination2').append($('waitingCoat'));$('waitingCoat').setAttribute('transform','translate(4050 460)');
 $('destination10').append($('artStation'));$('artStation').setAttribute('transform','translate(2465 0) scale(1)');
-$('destination10').append($('tileStation'));$('tileStation').setAttribute('transform','translate(2792 -40)');
+$('destination10').append($('tileStation'));$('tileStation').setAttribute('transform','translate(9344 145) scale(.65)');
 
 
 $('far').innerHTML=Array.from({length:32},(_,i)=>cloud(i*480-480,100+(i%3)*65,.7+(i%4)*.18)).join('')+P('M-5000 510H-600Q-350 410 0 400T350 470T1000 450T1650 460T2300 450T3000 450T3700 450T4400 450T5100 450T6200 495H30000V570H-5000Z','#a1bca0');

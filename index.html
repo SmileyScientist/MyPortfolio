@@ -227,15 +227,16 @@ function updateNavigation(){
  if(hint!==lastHint){$('hint').textContent=hint;lastHint=hint}
  if(active!==lastNav){lastNav=active;const n=$('steps'),b=buttons[active];if(b.offsetLeft!==undefined){const left=b.offsetLeft-n.offsetLeft;if(left<n.scrollLeft)n.scrollLeft=left;if(left+b.offsetWidth>n.scrollLeft+n.clientWidth)n.scrollLeft=left+b.offsetWidth-n.clientWidth;}}
 }
+function clearSceneFocus(){const f=document.activeElement;if(f?.closest?.('.mechanism'))f.blur()}
 function setPage(index){
- currentPage=destinationPage=index;traveling=false;document.body.classList.remove('traveling');window.scrollTo({top:pageY(index),behavior:'instant'});updateNavigation();render();
+ clearSceneFocus();currentPage=destinationPage=index;traveling=false;document.body.classList.remove('traveling');window.scrollTo({top:pageY(index),behavior:'instant'});updateNavigation();render();
 }
 // Progress with a short acceleration/deceleration and a long constant-speed section.
 function steadyProgress(t){const ramp=.08;t=clamp(t);if(t<ramp)return t*t/(2*ramp*(1-ramp));if(t>1-ramp){const d=1-t;return 1-d*d/(2*ramp*(1-ramp))}return (t-ramp/2)/(1-ramp)}
 function travelTo(index){
  if(traveling||index===currentPage||index<0||index>=pages.length)return;
  if(index!==currentPage+1||matchMedia('(prefers-reduced-motion: reduce)').matches){setPage(index);return;}
- destinationPage=index;traveling=true;document.body.classList.add('traveling');updateNavigation();
+ clearSceneFocus();destinationPage=index;traveling=true;document.body.classList.add('traveling');updateNavigation();
  const start=performance.now(),from=pages[currentPage].units,to=pages[index].units;
  const duration=Math.max(2600,Math.min(12500,(to-from)*1750));
  function frame(now){

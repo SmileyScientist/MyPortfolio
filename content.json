@@ -1,12 +1,12 @@
 {
   "site": {
-    "title": "Anjali — A curious brain",
-    "header": "ANJALI JOGESHWAR / A curious brain"
+    "title": "Anjali's Portfolio",
+    "header": "Anjali Jogeshwar, Ph.D."
   },
   "chapters": [
     {
       "name": "Home",
-      "heading": "Hi, I’m Anjali Kishore Ritu Jogeshwar. You can call me Dr. Jo.",
+      "heading": "Hi, I’m Anjali a.k.a. Dr. Jo.",
       "context": "",
       "caption": {
         "title": "Hi, I’m Anjali.",
@@ -16,7 +16,7 @@
       "entries": [
         {
           "title": "Curious by nature",
-          "description": "A skill-hoarder, life-hacker and creative engineer-scientist with a doctorate."
+          "description": "I am a skill-hoarder, life-hacker and creative engineer-scientist with a doctorate."
         },
         {
           "title": "My purpose",
@@ -24,14 +24,14 @@
         },
         {
           "title": "Welcome to my portfolio",
-          "description": "Follow my curious brain as I learn, build and explore. I hope you enjoy the journey."
+          "description": "Follow my journey as I learn, build and explore. I hope you enjoy the trip."
         }
       ]
     },
     {
       "name": "From curious kid to an engineer",
       "heading": "From curious kid to an engineer",
-      "context": "Mumbai, India · School to undergraduate studies",
+      "context": "Mumbai, India",
       "caption": {
         "title": "An engineering beginning.",
         "description": "From school in India to a computer engineering degree — ready to fly to the United States."
@@ -40,15 +40,15 @@
       "entries": [
         {
           "title": "Beacon High School",
-          "description": "A highlight was my school trip to Egypt."
+          "description": "A key highlight was my school trip to Egypt."
         },
         {
           "title": "Jai Hind Junior College",
           "description": "Completed the final two years of secondary education (Grades 11 and 12)."
         },
         {
-          "title": "2012–2016 · Thadomal Shahani Engineering College",
-          "description": "Studied computer engineering."
+          "title": "Thadomal Shahani Engineering College",
+          "description": "Graduated as a computer engineer."
         },
         {
           "title": "2013 · CSI volunteer",
@@ -63,7 +63,7 @@
           "description": "Synapse yearbook Design Head; developed a product-marketing website."
         },
         {
-          "title": "During my bachelor’s · TheShopWiz",
+          "title": "2015 · During my bachelor’s · TheShopWiz",
           "description": "Served as CSO, early investor and early employee of a fashion-related digital platform."
         },
         {

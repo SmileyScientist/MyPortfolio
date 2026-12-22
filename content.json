@@ -1,0 +1,546 @@
+{
+  "site": {
+    "title": "Anjali — A curious brain",
+    "header": "ANJALI JOGESHWAR / A curious brain"
+  },
+  "chapters": [
+    {
+      "name": "Home",
+      "heading": "Hi, I’m Anjali Kishore Ritu Jogeshwar. You can call me Dr. Jo.",
+      "context": "",
+      "caption": {
+        "title": "Hi, I’m Anjali.",
+        "description": "Engineer by training, scientist by curiosity, builder at heart. I create imaging technology to improve everyday life."
+      },
+      "action": "Meet Anjali",
+      "entries": [
+        {
+          "title": "Curious by nature",
+          "description": "A skill-hoarder, life-hacker and creative engineer-scientist with a doctorate."
+        },
+        {
+          "title": "My purpose",
+          "description": "I want to use my skills to develop technology that makes everyone’s life better."
+        },
+        {
+          "title": "Welcome to my portfolio",
+          "description": "Follow my curious brain as I learn, build and explore. I hope you enjoy the journey."
+        }
+      ]
+    },
+    {
+      "name": "From curious kid to an engineer",
+      "heading": "From curious kid to an engineer",
+      "context": "Mumbai, India · School to undergraduate studies",
+      "caption": {
+        "title": "An engineering beginning.",
+        "description": "From school in India to a computer engineering degree — ready to fly to the United States."
+      },
+      "action": "Explore education",
+      "entries": [
+        {
+          "title": "Beacon High School",
+          "description": "A highlight was my school trip to Egypt."
+        },
+        {
+          "title": "Jai Hind Junior College",
+          "description": "Completed the final two years of secondary education (Grades 11 and 12)."
+        },
+        {
+          "title": "2012–2016 · Thadomal Shahani Engineering College",
+          "description": "Studied computer engineering."
+        },
+        {
+          "title": "2013 · CSI volunteer",
+          "description": "Contributed to student activities."
+        },
+        {
+          "title": "2014 · Creative software & events",
+          "description": "Designed websites and printable materials for CSI; coordinated IEEE ISAAC competitions."
+        },
+        {
+          "title": "2015 · Design & web development",
+          "description": "Synapse yearbook Design Head; developed a product-marketing website."
+        },
+        {
+          "title": "During my bachelor’s · TheShopWiz",
+          "description": "Served as CSO, early investor and early employee of a fashion-related digital platform."
+        },
+        {
+          "title": "2016 · B.E. in Computer Engineering",
+          "description": "University of Mumbai. Developed MATLAB algorithms recognizing 26 ASL gestures; Outstanding Project Award."
+        },
+        {
+          "title": "2016 · India → USA",
+          "description": "Accepted to RIT for an M.S. in Imaging Science."
+        }
+      ]
+    },
+    {
+      "name": "University and projects",
+      "heading": "University and projects",
+      "context": "2016–2023 · Rochester Institute of Technology",
+      "caption": {
+        "title": "A place to learn.",
+        "description": "2016–2023 · Imaging science, research projects and hackathons. An MS adds the scientist’s coat."
+      },
+      "action": "Explore projects",
+      "entries": [
+        {
+          "title": "2016 · Research website",
+          "description": "Developed a research website at RIT."
+        },
+        {
+          "title": "2017 · ASL For All",
+          "description": "Built a sign-language translation prototype in 36 hours; Best Machine Learning Innovation Hack at Cornell BigRed//Hacks."
+        },
+        {
+          "title": "2017–2023 · Graduate research",
+          "description": "Studied human visual perception, eye tracking and behavior at the Chester F. Carlson Center for Imaging Science."
+        },
+        {
+          "title": "2018 · Just Breathe",
+          "description": "Built a temperature-sensor research prototype in 12 hours; Best Hardware Hack at WiCHacks. Not a diagnostic device."
+        },
+        {
+          "title": "2019 · Hand and object interaction",
+          "description": "Developed a Python pipeline for hand localization and interaction with printed imagery; Best Student Poster at WNYISPW.",
+          "url": "https://www.visionsciences.org/programs/VSS_2019_Program.pdf#page=62"
+        },
+        {
+          "title": "2019 · M.S. in Imaging Science",
+          "description": "RIT. Thesis: Tool for the Analysis of Human Interaction with Two-Dimensional Printed Imagery."
+        },
+        {
+          "title": "2020 · The Cone Model",
+          "description": "Designed and implemented a model of gaze uncertainty in Unity and VR."
+        },
+        {
+          "title": "2020 · VR driving simulation",
+          "description": "Applied gaze methodology in a virtual driving simulation platform."
+        },
+        {
+          "title": "2020 · Motion and gaze",
+          "description": "Developed analysis and visualization tools for motion and gaze."
+        },
+        {
+          "title": "2021 · GazeEnViz4D",
+          "description": "Built a Python pipeline for visualizing gaze and observer motion in reconstructed 3D environments over time."
+        },
+        {
+          "title": "Graduate studies · Economical Braille printer",
+          "description": "Built an accessible printing hackathon prototype."
+        }
+      ]
+    },
+    {
+      "name": "PhD and early industry experience",
+      "heading": "PhD and early industry experience",
+      "context": "2018–2023 · From research to industry",
+      "caption": {
+        "title": "A doctorate and a new chapter.",
+        "description": "Explore my internships during graduate school and my PhD in imaging science."
+      },
+      "action": "Explore internships",
+      "entries": [
+        {
+          "title": "2018 · Kodak Alaris",
+          "description": "Innovation Fellowship Intern; market research and product-design strategy."
+        },
+        {
+          "title": "2019 · Kodak Alaris",
+          "description": "Innovation Research Intern; data collection, analysis and 3D imaging-system development."
+        },
+        {
+          "title": "2021 · Lenovo / Motorola",
+          "description": "Research Intern; developed 20+ preprocessing techniques and two post-processing pipelines; conducted 100+ algorithm tests and created a 1,000+ image dataset."
+        },
+        {
+          "title": "2022 · SafelyYou",
+          "description": "Computer Vision Research Intern; researched reducing false alarms in elder-care fall detection."
+        },
+        {
+          "title": "2023 · Ph.D. in Imaging Science",
+          "description": "RIT. Advanced eye tracking, gaze uncertainty and multidimensional visualization."
+        }
+      ]
+    },
+    {
+      "name": "Industry",
+      "heading": "Industry experience",
+      "context": "",
+      "caption": {
+        "title": "Building in industry.",
+        "description": "Explore my full-time work at Motorola and Circle Optics by selecting a sensor."
+      },
+      "action": "Explore sensors",
+      "entries": [
+        {
+          "title": "Motorola Mobility · Staff Researcher",
+          "description": "February 2023–August 2024. Intelligent camera systems, low-light imaging and image-quality evaluation."
+        },
+        {
+          "title": "Circle Optics · Senior Computer Vision Engineer",
+          "description": "August 2024–present. Multimodal imaging, 3D reconstruction, human-inspired perception and technical leadership as Principal Investigator."
+        },
+        {
+          "title": "Smartphone cameras · Motorola",
+          "description": "Curated 30,000+ data points for neural-network training and evaluation; developed 15 Android image-capture applications; manually optimized 2,000+ training sets. Improved research workflows for low-light imaging and image-quality evaluation."
+        },
+        {
+          "title": "Panoramic cameras · Circle Optics",
+          "description": "Principal Investigator on a publicly documented $1.249M federally funded 3D reconstruction project. Led technical execution of panoramic imaging workflows for spatial modeling."
+        },
+        {
+          "title": "LiDAR and RGB-D · Circle Optics",
+          "description": "Developed multimodal reconstruction and sensor-fusion workflows combining visual and depth observations to support spatial modeling."
+        },
+        {
+          "title": "Event-based sensors · Circle Optics",
+          "description": "Led software development for event-based imaging and demonstrated detection and tracking of fast-moving objects."
+        },
+        {
+          "title": "Imaging and perception · Circle Optics",
+          "description": "Developed computer-vision software for object detection, identification and segmentation to support machine perception and situational awareness."
+        }
+      ]
+    },
+    {
+      "name": "Expertise Lab",
+      "heading": "Expertise Lab",
+      "context": "",
+      "caption": {
+        "title": "The Expertise Lab.",
+        "description": "Experiment with the optical bench or explore the tools, skills and capabilities behind my work."
+      },
+      "action": "Explore expertise",
+      "entries": [
+        {
+          "title": "Computer vision & computational imaging",
+          "description": "Image processing, multiview imaging, signal processing, optics, computational photography and visual perception."
+        },
+        {
+          "title": "Human perception & experimental science",
+          "description": "Eye tracking, hand tracking, human-subject experiments, behavior analysis, psychophysics, HCI and data visualization."
+        },
+        {
+          "title": "3D & multimodal perception",
+          "description": "Structure from Motion, SLAM, reconstruction, motion tracking and sensor fusion."
+        },
+        {
+          "title": "Artificial intelligence",
+          "description": "Deep learning, machine learning, neural network training, dataset creation and evaluation."
+        },
+        {
+          "title": "Software engineering",
+          "description": "Python, C#, MATLAB, C, C++, Arduino, Android development, HTML, CSS and JavaScript."
+        },
+        {
+          "title": "Research tools & frameworks",
+          "description": "PyTorch, TensorFlow, Keras, Unity, OpenCV, Open3D, Trimesh and COLMAP."
+        },
+        {
+          "title": "Sensors & platforms",
+          "description": "Wearable eye trackers, VR headsets, IMUs, imaging sensors, LiDAR and Raspberry Pi."
+        },
+        {
+          "title": "Technical leadership",
+          "description": "Research planning, collaborative ideation, experimental design and technical project leadership."
+        }
+      ]
+    },
+    {
+      "name": "Research & Impact",
+      "heading": "Publications, patent & impact",
+      "context": "",
+      "caption": {
+        "title": "Making waves.",
+        "description": "Explore publications, a granted patent and the reach of research."
+      },
+      "action": "Explore publications & patent",
+      "entries": [
+        {
+          "title": "2026 · Granted U.S. patent",
+          "description": "Artificial Intelligence Enhanced Mobile Camera Interface. U.S. Patent No. 12,671,895 B1, granted June 30, 2026; named co-inventor. Assigned to Motorola Mobility LLC.",
+          "url": "https://patentsgazette.uspto.gov/week26/OG/html/1547-5/US12671895-20260630.html"
+        },
+        {
+          "title": "2024 · Eyetracking Research",
+          "description": "Jogeshwar & Pelz. Chapter in The Cambridge Handbook of Research Methods and Statistics for the Social and Behavioral Sciences, Volume 2."
+        },
+        {
+          "title": "2023 · Doctoral dissertation",
+          "description": "Look at the Bigger Picture: Analyzing Eye Tracking Data With Multi-Dimensional Visualization. Rochester Institute of Technology."
+        },
+        {
+          "title": "2021 · GazeEnViz4D",
+          "description": "4-D Gaze-in-Environment Visualization Pipeline. Procedia Computer Science, 192, 2952–2961."
+        },
+        {
+          "title": "2020 · Motion and gaze",
+          "description": "Analysis and visualization tool for motion and gaze. ACM Symposium on Eye Tracking Research and Applications."
+        },
+        {
+          "title": "2020 · The Cone Model",
+          "description": "Recognizing gaze uncertainty in virtual environments. Electronic Imaging."
+        },
+        {
+          "title": "2020 · VR driving simulation",
+          "description": "Demonstration of a Virtual Reality Driving Simulation Platform. Electronic Imaging."
+        },
+        {
+          "title": "2019 · Master's thesis",
+          "description": "Tool for the Analysis of Human Interaction with Two-Dimensional Printed Imagery. Rochester Institute of Technology."
+        },
+        {
+          "title": "2016 · Hand gesture recognition",
+          "description": "Walsh transformation (International Journal of Computer Applications) and Daubechies wavelet transformation (International Conference and Workshop on Electronics & Telecommunication Engineering)."
+        },
+        {
+          "title": "2019 · Novel offline technique to process and understand interaction with printed imagery",
+          "description": "First-author conference abstract, Vision Sciences Society Annual Meeting, poster 36.348. Related to my master's research on analyzing hand and gaze interactions with printed imagery.",
+          "url": "https://www.visionsciences.org/programs/VSS_2019_Program.pdf#page=62"
+        },
+        {
+          "title": "Direct academic citations & research influence",
+          "description": "My motion-and-gaze visualization research and GazeEnViz4D are discussed in a published systematic review of 3D eye-tracking visualization and analysis tools.",
+          "url": "https://www.frontiersin.org/journals/neuroergonomics/articles/10.3389/fnrgo.2022.910019/full"
+        },
+        {
+          "title": "Research in the literature",
+          "description": "Explore an example of scholarship referencing my work on gaze visualization, eye-tracking uncertainty and multidimensional analysis.",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-research-methods-and-statistics-for-the-social-and-behavioral-sciences/behavioral-measures/43FE3BE01754B63006BCAEFB1B0E3DE4"
+        }
+      ]
+    },
+    {
+      "name": "Achievements",
+      "heading": "Awards & recognition",
+      "context": "",
+      "caption": {
+        "title": "Little victories.",
+        "description": "Awards, milestones and recognition along the way."
+      },
+      "action": "Open award cabinet",
+      "entries": [
+        {
+          "title": "2026 · ISTC Mentor of the Year",
+          "description": "Recognition for mentoring."
+        },
+        {
+          "title": "2026 · TechRochester",
+          "description": "Emerging Technology Woman nominee."
+        },
+        {
+          "title": "2023 · Motorola Global Hackathon",
+          "description": "Featured among the top 50 projects."
+        },
+        {
+          "title": "2022 · RIT",
+          "description": "Five-year Peer Advisor Leader appreciation."
+        },
+        {
+          "title": "2019 · WNYISPW",
+          "description": "Best Student Poster for hand localization and grasp analysis."
+        },
+        {
+          "title": "2018 · WiCHacks",
+          "description": "Best Hardware Hack."
+        },
+        {
+          "title": "2016 · TSEC",
+          "description": "Hall of Fame and Outstanding Project Award (2015–2016)."
+        },
+        {
+          "title": "BrickHacks",
+          "description": "Recognition for an economical Braille printer prototype."
+        },
+        {
+          "title": "BigRed//Hacks · 2017",
+          "description": "Recognition for ASL For All, a sign-language translation project."
+        },
+        {
+          "title": "RIT International Student Outstanding Service Award",
+          "description": "Recognition for service to international students."
+        },
+        {
+          "title": "RIT Outstanding Graduate Woman",
+          "description": "Nominated for Outstanding Graduate Woman."
+        }
+      ]
+    },
+    {
+      "name": "Mentorship & Service",
+      "heading": "Mentorship & service",
+      "context": "",
+      "caption": {
+        "title": "Growing other brains.",
+        "description": "Mentorship, service and sharing knowledge."
+      },
+      "action": "Explore mentorship",
+      "entries": [
+        {
+          "title": "Peer Advisor Leader · RIT",
+          "description": "2018–2023. Advised 125+ international students from 35+ countries and supported orientation and transition programming."
+        },
+        {
+          "title": "ISTC mentoring",
+          "description": "Mentor of the Year, 2026."
+        },
+        {
+          "title": "Peer reviewing & program committee",
+          "description": "Completed peer reviews for scientific conferences; EMDPA special session program committee at KES, 2024–2026."
+        },
+        {
+          "title": "Optical Society of America · RIT Chapter",
+          "description": "Vice President, 2019–2020. Organized imaging events and science outreach."
+        },
+        {
+          "title": "Global Union · RIT",
+          "description": "Director and Assistant Director of Finance, 2017–2018; supported airport pickup for incoming international students as Summer Associate in 2018."
+        },
+        {
+          "title": "Invited research presentations",
+          "description": "Presented lab research to FRAM Signature Lecture attendees and RIT's Board of Trustees and President in September 2022."
+        },
+        {
+          "title": "Speaking & panels",
+          "description": "Graduate Study and Research Symposium, 2022; Virtual International Conference, 2022; RIT Mentoring Café, 2021; Edison High School Diversity-in-Technology panel, 2019."
+        },
+        {
+          "title": "Community service",
+          "description": "Supported the Global Women of Light Symposium (2016) and coordinated competitions for IEEE ISAAC (2014)."
+        },
+        {
+          "title": "Justin Cabana · Student mentorship",
+          "description": "Mentored Justin Cabana on an eye-tracking project."
+        },
+        {
+          "title": "Girls Who Code",
+          "description": "Participated as a judge."
+        },
+        {
+          "title": "USRSE",
+          "description": "Contributed professional service."
+        }
+      ]
+    },
+    {
+      "name": "Still Curious",
+      "heading": "Still curious",
+      "context": "",
+      "caption": {
+        "title": "Still curious.",
+        "description": "Look through the telescope — and let’s build something meaningful together."
+      },
+      "action": "More about me",
+      "entries": [
+        {
+          "title": "My vision",
+          "description": "Use imaging, artificial intelligence, multimodal sensing and related technologies to help people with everyday tasks, health and safety, while encouraging others to contribute to science and their communities."
+        },
+        {
+          "title": "Painting",
+          "description": "Art and painting are creative interests."
+        },
+        {
+          "title": "Boating & outdoors",
+          "description": "I enjoy boating and spending time outdoors."
+        },
+        {
+          "title": "LinkedIn",
+          "description": "Explore my public professional profile.",
+          "url": "https://www.linkedin.com/in/anjali-jogeshwar"
+        },
+        {
+          "title": "RIT research spotlight",
+          "description": "Read about my imaging science journey.",
+          "url": "https://www.rit.edu/science/spotlights/exploring-new-frontiers-imaging-science"
+        },
+        {
+          "title": "Research publications",
+          "description": "Explore my publicly available research bibliography.",
+          "url": "https://www.csauthors.net/anjali-k-jogeshwar/"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "title": "Every journey starts somewhere.",
+      "description": "In Mumbai, a curious brain packs its suitcase and sets out."
+    },
+    {
+      "title": "A new horizon.",
+      "description": "Walk through the terminal and board the waiting aircraft."
+    },
+    {
+      "title": "Across the ocean.",
+      "description": "From India to the United States, curiosity crosses an ocean."
+    },
+    {
+      "title": "A place to learn.",
+      "description": "Land, disembark and walk toward the university."
+    },
+    {
+      "title": "The first milestone.",
+      "description": "Collect the graduation cap. The next adventure awaits."
+    },
+    {
+      "title": "Learning by doing.",
+      "description": "Time to turn curiosity into motion."
+    },
+    {
+      "title": "Building things.",
+      "description": "Try the gripper and sensor, and explore industry."
+    },
+    {
+      "title": "Curiosity in motion.",
+      "description": "Hop onto the scooter and head to the laboratory."
+    },
+    {
+      "title": "Asking better questions.",
+      "description": "Switch on the optical bench and explore your expertise."
+    },
+    {
+      "title": "Ideas take flight.",
+      "description": "Board the rocket. Follow an idea beyond the laboratory."
+    },
+    {
+      "title": "Making waves.",
+      "description": "Illuminate a network of ideas and see how far they can travel."
+    },
+    {
+      "title": "Small leaps, big milestones.",
+      "description": "Take a few low-gravity steps toward the achievements."
+    },
+    {
+      "title": "Little victories.",
+      "description": "Pick up the medal — every milestone becomes part of the journey."
+    },
+    {
+      "title": "Bring curiosity back home.",
+      "description": "Board the return capsule and descend under its parachute."
+    },
+    {
+      "title": "Growing other brains.",
+      "description": "Share an idea with the little brains, then review and refine the open pages."
+    },
+    {
+      "title": "Away from the lab.",
+      "description": "Step onto the little boat and paddle across the lake."
+    },
+    {
+      "title": "Room to create.",
+      "description": "Passing through a little creative retreat before the next horizon."
+    },
+    {
+      "title": "The next horizon.",
+      "description": "Climb into the balloon and rise above the familiar landscape."
+    },
+    {
+      "title": "Still curious.",
+      "description": "Look through the telescope. There is always something new to discover."
+    }
+  ]
+}

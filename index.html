@@ -389,14 +389,15 @@ const inlineContent=Object.fromEntries(content.chapters.slice(0,4).map((c,i)=>[i
 const htmlText=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sensorIndex={phone:2,panoramic:3,lidar:4,event:5,perception:6};
 let lastInlinePage=-1,selectedSensor=null;
+function bulletText(title,description){const label=String(title??'').trim(),desc=String(description??'').trim();return (label?'<strong>'+htmlText(label)+'</strong>':'')+(label&&desc?' — ':'')+htmlText(desc);}
 function inlineMarkup(page){
  const d=inlineContent[page],heading='<h2 id="sceneInfoTitle">'+htmlText(d.title)+'</h2>'+(d.context?'<p class="context">'+htmlText(d.context)+'</p>':'');
  if(page===2)return heading+'<div class="project-list">'+d.bullets.map(([label,desc,url])=>'<details><summary>'+htmlText(label)+'</summary><p>'+htmlText(desc)+'</p>'+(url?'<a class="source-link" href="'+htmlText(url)+'" target="_blank" rel="noopener noreferrer">Explore research</a>':'')+'</details>').join('')+'</div>';
- return heading+'<ul>'+d.bullets.map(([label,desc])=>'<li><strong>'+htmlText(label)+'</strong>'+(desc?' — '+htmlText(desc):'')+'</li>').join('')+'</ul>';
+ return heading+'<ul>'+d.bullets.map(([label,desc])=>'<li>'+bulletText(label,desc)+'</li>').join('')+'</ul>';
 }
 function updateIndustryScreen(){
  const panel=$('sceneInfo'),p=portfolioContent[4],item=selectedSensor?p[sensorIndex[selectedSensor]]:null;
- panel.innerHTML=item?'<button class="industry-back" id="industryBack">← Industry overview</button><h2 id="sceneInfoTitle">'+htmlText(item[0])+'</h2><p class="sensor-impact">'+htmlText(item[1])+'</p><p class="industry-prompt">Select another sensor on the workbench to explore.</p>':'<h2 id="sceneInfoTitle">'+htmlText(content.chapters[4].heading)+'</h2><ul>'+p.slice(0,2).map(([t,d])=>'<li><strong>'+htmlText(t)+'</strong> — '+htmlText(d)+'</li>').join('')+'</ul><p class="industry-prompt">← Select a sensor on the workbench to discover my projects.</p>';
+ panel.innerHTML=item?'<button class="industry-back" id="industryBack">← Industry overview</button><h2 id="sceneInfoTitle">'+htmlText(item[0])+'</h2><p class="sensor-impact">'+htmlText(item[1])+'</p><p class="industry-prompt">Select another sensor on the workbench to explore.</p>':'<h2 id="sceneInfoTitle">'+htmlText(content.chapters[4].heading)+'</h2><ul>'+p.slice(0,2).map(([t,d])=>'<li>'+bulletText(t,d)+'</li>').join('')+'</ul><p class="industry-prompt">← Select a sensor on the workbench to discover my projects.</p>';
  panel.scrollTop=0;
  if(item)$('industryBack').onclick=()=>{selectedSensor=null;updateIndustryScreen();};
  for(const [key] of sensorRack)$('sensor-'+key).setAttribute('aria-pressed',String(key===selectedSensor));

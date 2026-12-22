@@ -51,28 +51,28 @@
           "description": "Graduated as a computer engineer."
         },
         {
-          "title": "2013 · CSI volunteer",
-          "description": "Contributed to student activities.",
+          "title": "2013 · Computer Society of India (CSI) volunteer",
+          "description": "Contributed to student activities and technical workshops.",
           "indent": true
         },
         {
-          "title": "2014 · Creative software & events",
-          "description": "Designed websites and printable materials for CSI; coordinated IEEE ISAAC competitions.",
+          "title": "2014 · CSI Software Head (Creative)",
+          "description": "Designed websites and printable materials for CSI and coordinated IEEE ISAAC competitions.",
           "indent": true
         },
         {
-          "title": "2015 · Design & web development",
-          "description": "Synapse yearbook Design Head; developed a product-marketing website.",
+          "title": "2015 · Synapse yearbook Design Head",
+          "description": Developed a product-marketing website and the yearly magazine.",
           "indent": true
         },
         {
-          "title": "2015 · During my bachelor’s · TheShopWiz",
+          "title": "2015 · TheShopWiz",
           "description": "Served as CSO, early investor and early employee of a fashion-related digital platform.",
           "indent": true
         },
         {
           "title": "2016 · B.E. in Computer Engineering",
-          "description": "University of Mumbai. Developed MATLAB algorithms recognizing 26 ASL gestures; Outstanding Project Award.",
+          "description": "University of Mumbai. Developed MATLAB algorithms recognizing 26 ASL gestures. \n Also received the Outstanding Project Award.",
           "indent": true
         },
         {

@@ -34,7 +34,7 @@
       "context": "Mumbai, India",
       "caption": {
         "title": "An engineering beginning.",
-        "description": "From school in India to a computer engineering degree — ready to fly to the United States."
+        "description": "From school in India to a computer engineering degree: ready to fly to the United States."
       },
       "action": "Explore education",
       "entries": [
@@ -52,23 +52,28 @@
         },
         {
           "title": "2013 · CSI volunteer",
-          "description": "Contributed to student activities."
+          "description": "Contributed to student activities.",
+          "indent": true
         },
         {
           "title": "2014 · Creative software & events",
-          "description": "Designed websites and printable materials for CSI; coordinated IEEE ISAAC competitions."
+          "description": "Designed websites and printable materials for CSI; coordinated IEEE ISAAC competitions.",
+          "indent": true
         },
         {
           "title": "2015 · Design & web development",
-          "description": "Synapse yearbook Design Head; developed a product-marketing website."
+          "description": "Synapse yearbook Design Head; developed a product-marketing website.",
+          "indent": true
         },
         {
           "title": "2015 · During my bachelor’s · TheShopWiz",
-          "description": "Served as CSO, early investor and early employee of a fashion-related digital platform."
+          "description": "Served as CSO, early investor and early employee of a fashion-related digital platform.",
+          "indent": true
         },
         {
           "title": "2016 · B.E. in Computer Engineering",
-          "description": "University of Mumbai. Developed MATLAB algorithms recognizing 26 ASL gestures; Outstanding Project Award."
+          "description": "University of Mumbai. Developed MATLAB algorithms recognizing 26 ASL gestures; Outstanding Project Award.",
+          "indent": true
         },
         {
           "title": "2016 · India → USA",
@@ -431,7 +436,7 @@
       "context": "",
       "caption": {
         "title": "Still curious.",
-        "description": "Look through the telescope — and let’s build something meaningful together."
+        "description": "Look through the telescope: and let’s build something meaningful together."
       },
       "action": "More about me",
       "entries": [
@@ -516,7 +521,7 @@
     },
     {
       "title": "Little victories.",
-      "description": "Pick up the medal — every milestone becomes part of the journey."
+      "description": "Pick up the medal: every milestone becomes part of the journey."
     },
     {
       "title": "Bring curiosity back home.",

@@ -155,14 +155,28 @@ function uniIcon(title){
  ];
  return (shapes.find(([pattern])=>pattern.test(name))||[/./,'<path d="M-14 13V-13H10L15 -8V13Z M10 -13V-8H15M-7 -3H8M-7 3H8M-7 9H4"/>'])[1]
 }
-function uniLabel(title,max){
+function uniLabel(title,available,preferred,compact){
  const match=title.match(/^(.*?)\s*·\s*(.*)$/);
  const date=match?match[1]:'', label=match?match[2]:title;
- const lines=[];let line='';
- for(const word of label.split(/\s+/)){if(line&&(line+' '+word).length>max){lines.push(line);line=word}else line+=(line?' ':'')+word;}
+ const words=label.split(/\s+/).filter(Boolean);
+ const canvas=document.createElement('canvas'),ctx=canvas.getContext?.('2d');
+ const measure=(line,size)=>{if(ctx){ctx.font='600 '+size+'px system-ui';return ctx.measureText(line).width}return line.length*size*.56};
+ const minimum=compact?Math.min(preferred,10):Math.min(preferred,preferred-2.5);
+ for(let size=preferred;size>=minimum-.01;size-=.5){
+   if(measure(label,size)<=available)return {date,lines:[label],size};
+   let best=null;
+   for(let i=1;i<words.length;i++){
+      const lines=[words.slice(0,i).join(' '),words.slice(i).join(' ')],widths=lines.map(l=>measure(l,size));
+      if(Math.max(...widths)<=available&&(!best||Math.abs(widths[0]-widths[1])<best.diff))best={lines,diff:Math.abs(widths[0]-widths[1])};
+   }
+   if(best)return {date,lines:best.lines,size};
+ }
+ const size=minimum,lines=[];let line='';
+ for(const word of words){if(line&&measure(line+' '+word,size)>available){lines.push(line);line=word}else line+=(line?' ':'')+word;}
  if(line)lines.push(line);
- if(lines.length>2){lines[1]=lines.slice(1).join(' ');if(lines[1].length>max+1)lines[1]=lines[1].slice(0,max-1)+'…';lines.length=2;}
- return {date,lines};
+ const limit=compact?2:3;
+ if(lines.length>limit){lines[limit-1]=lines.slice(limit-1).join(' ');while(measure(lines[limit-1]+'…',size)>available&&lines[limit-1].length>1)lines[limit-1]=lines[limit-1].slice(0,-1);lines[limit-1]+='…';lines.length=limit;}
+ return {date,lines,size};
 }
 function universityBuilding(layout){
  const compact=layout==="compact",panoramic=layout==="panoramic";
@@ -170,13 +184,13 @@ function universityBuilding(layout){
  const left=-width/2, top=compact?170:200, bottom=488, gap=compact?12:panoramic?24:18,side=compact?19:panoramic?44:32;
  const ww=(width-2*side-(cols-1)*gap)/cols,hh=Math.min(compact?80:132,(bottom-top-(rows-1)*10)/rows),firstY=top+(bottom-top-(hh*rows+(rows-1)*10))/2;
  let a='<g id="uni-'+layout+'">';
- a+=wash(R(left,top-20,width,570-top+20,'url(#campusWall)','#967a66',4)+R(left-9,top-30,width+18,15,'#a66e64','#87645a',2)+R(compact?-82:-145,top-83,compact?164:290,64,'#e6d0ab','#9f856d',2)+P('M'+(compact?-96:-160)+' '+(top-83)+'L0 '+(top-145)+'L'+(compact?96:160)+' '+(top-83)+'Z','#9d7568','#8c655d',3)+oval(0,top-102,17,17,'#f4e7c9')+line('M0 '+(top-113)+'v11l8 4','#536c64',2)+R(left+12,top-25,width-24,8,'#d6bea0','none')+R(compact?-91:-150,top-70,compact?182:300,28,'#f0dfb9','#b69a79',2)+R(left,527,width,10,'#c3a98b','none')+R(left-10,565,width+20,9,'#c8b293','#a48a6f',2));
+ a+=wash(R(left,top-20,width,570-top+20,'url(#campusWall)','#967a66',4)+R(left-9,top-30,width+18,15,'#a66e64','#87645a',2)+R(compact?-82:-180,top-83,compact?164:360,64,'#e6d0ab','#9f856d',2)+P('M'+(compact?-96:-195)+' '+(top-83)+'L0 '+(top-145)+'L'+(compact?96:195)+' '+(top-83)+'Z','#9d7568','#8c655d',3)+oval(0,top-102,17,17,'#f4e7c9')+line('M0 '+(top-113)+'v11l8 4','#536c64',2)+R(left+12,top-25,width-24,8,'#d6bea0','none')+R(compact?-91:-184,top-70,compact?182:368,28,'#f0dfb9','#b69a79',2)+R(left,527,width,10,'#c3a98b','none')+R(left-10,565,width+20,9,'#c8b293','#a48a6f',2));
  a+=T(0,top-50,'UNIVERSITY',compact?15:20);
  a+='<text x="0" y="'+(top-34)+'" text-anchor="middle" font-family="system-ui" font-size="'+(compact?12:15)+'" font-weight="500" fill="#354c48">'+uniEscape(content.chapters[2].context)+'</text>';
  a+=wash(P('M-25 563V548Q0 526 25 548V563Z','#6a8a87','#5a7572',2)+line('M0 537V563','#d7c6a5',2));
  universityEntries.forEach((entry,i)=>{
    const row=Math.floor(i/cols),col=i%cols,items=Math.min(cols,n-row*cols),x=(col-(items-1)/2)*(ww+gap),y=firstY+row*(hh+10);
-   const labelSize=Math.min(compact?12.7:panoramic?19:16.5,hh*.16),dateSize=Math.min(compact?11:panoramic?15.5:13.5,hh*.14),maxChars=Math.max(10,Math.floor((ww-16)/(labelSize*.57))),label=uniLabel(entry.title,maxChars),iconScale=Math.min(compact?1:panoramic?1.4:1.2,hh/95),dateY=compact?14:19,iconY=hh*.40,labelY=hh*.78-(label.lines.length-1)*labelSize*.55;
+   const preferredLabelSize=Math.min(compact?12.7:panoramic?19:16.5,hh*.16),dateSize=Math.min(compact?11:panoramic?15.5:13.5,hh*.14),label=uniLabel(entry.title,ww-14,preferredLabelSize,compact),labelSize=label.size,iconScale=Math.min(compact?1:panoramic?1.4:1.2,hh/95),dateY=compact?14:19,iconY=hh*.40,labelY=hh*.78-(label.lines.length-1)*labelSize*.55;
    a+='<g class="mechanism uni-window" data-entry="'+i+'" role="button" tabindex="-1" aria-expanded="false" aria-controls="universityBubble" aria-label="'+uniEscape(entry.title)+'" transform="translate('+x+' '+y+')">'+
       '<rect class="window-frame" x="'+(-ww/2-4)+'" y="-3" width="'+(ww+8)+'" height="'+(hh+6)+'" rx="6" fill="#d9c4a0" stroke="#a27e65" stroke-width="2"/>'+
       '<rect class="window-pane" x="'+(-ww/2)+'" y="0" width="'+ww+'" height="'+hh+'" rx="4"/>'+

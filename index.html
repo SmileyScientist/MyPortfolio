@@ -56,16 +56,16 @@
 
 /* University: projects live inside the illuminated campus windows. */
 .uni-window{outline:none;cursor:pointer}
-.uni-window .window-pane{fill:#739c9a;stroke:#678681;stroke-width:2;transition:fill .18s,stroke .18s}
+.uni-window .window-pane{fill:#5d8380;stroke:#678681;stroke-width:2;transition:fill .18s,stroke .18s}
 .uni-window .window-icon{stroke:#fff2d5;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
-.uni-window .window-label{fill:#f8f0d9;font-family:system-ui;font-weight:650;text-anchor:middle;pointer-events:none}
+.uni-window .window-label{fill:#fff5de;font-family:system-ui;font-weight:600;text-anchor:middle;pointer-events:none}
 .uni-window .window-date{fill:#f2dca6;font-family:system-ui;font-weight:650;text-anchor:middle;pointer-events:none}
 .uni-window:hover .window-pane,.uni-window:focus-visible .window-pane,.uni-window[aria-expanded=true] .window-pane{fill:#466f69;stroke:#f1d19b;stroke-width:3}
 .uni-window:focus-visible .window-frame{stroke:#304a48;stroke-width:4}
 #universityBubble[hidden],#universityConnector[hidden],#universityBubbleLink[hidden]{display:none!important}
-#universityBubble{position:fixed;z-index:5;width:min(340px,calc(100vw - 28px));border:1px solid #a89a80;border-radius:18px;background:#f8efde;color:#354c48;box-shadow:0 7px 22px #253e3a30;padding:15px 17px 17px}
-#universityBubble h2{font-size:18px;line-height:1.25;margin:0 32px 8px 0;color:#354c48}
-#universityBubble p{color:#405950;font-size:14px;line-height:1.5;white-space:pre-line}
+#universityBubble{position:fixed;z-index:5;width:min(380px,calc(100vw - 28px));border:1px solid #a89a80;border-radius:18px;background:#f8efde;color:#354c48;box-shadow:0 7px 22px #253e3a30;padding:15px 17px 17px}
+#universityBubble h2{font-size:20px;line-height:1.25;margin:0 32px 8px 0;color:#354c48}
+#universityBubble p{color:#405950;font-size:16px;line-height:1.5;white-space:pre-line}
 #universityBubble .bubble-scroll{overflow:auto;max-height:calc(min(340px,100dvh - 160px) - 32px);overscroll-behavior:contain}
 #universityClose{position:absolute;right:8px;top:8px;border:0;border-radius:50%;color:#354c48;font-size:20px;line-height:1;padding:6px 9px}
 #universityClose:hover{background:#e4d8bd}
@@ -164,18 +164,19 @@ function uniLabel(title,max){
  if(lines.length>2){lines[1]=lines.slice(1).join(' ');if(lines[1].length>max+1)lines[1]=lines[1].slice(0,max-1)+'…';lines.length=2;}
  return {date,lines};
 }
-function universityBuilding(compact){
- const n=universityEntries.length,cols=compact?3:6,rows=Math.max(1,Math.ceil(n/cols)),width=compact?424:896;
- const left=-width/2, top=compact?170:218, bottom=485, gap=compact?12:19,side=compact?19:30;
- const ww=(width-2*side-(cols-1)*gap)/cols,hh=Math.min(compact?80:118,(bottom-top-(rows-1)*10)/rows),firstY=top+(bottom-top-(hh*rows+(rows-1)*10))/2;
- let a='<g id="uni-'+(compact?'compact':'wide')+'">';
- a+=wash(R(left,top-20,width,570-top+20,'url(#campusWall)','#967a66',4)+R(left-9,top-30,width+18,15,'#a66e64','#87645a',2)+R(-82,top-83,164,64,'#e6d0ab','#9f856d',2)+P('M-96 '+(top-83)+'L0 '+(top-145)+'L96 '+(top-83)+'Z','#9d7568','#8c655d',3)+oval(0,top-102,17,17,'#f4e7c9')+line('M0 '+(top-113)+'v11l8 4','#536c64',2)+R(left+12,top-25,width-24,8,'#d6bea0','none')+R(-91,top-70,182,26,'#f0dfb9','#b69a79',2)+R(left,527,width,10,'#c3a98b','none')+R(left-10,565,width+20,9,'#c8b293','#a48a6f',2));
- a+=T(0,top-52,'UNIVERSITY',15);
- a+='<text x="0" y="'+(top-34)+'" text-anchor="middle" font-family="system-ui" font-size="12" fill="#354c48">'+uniEscape(content.chapters[2].context)+'</text>';
+function universityBuilding(layout){
+ const compact=layout==="compact",panoramic=layout==="panoramic";
+ const n=universityEntries.length,cols=compact?3:6,rows=Math.max(1,Math.ceil(n/cols)),width=compact?424:panoramic?1440:1010;
+ const left=-width/2, top=compact?170:200, bottom=488, gap=compact?12:panoramic?24:18,side=compact?19:panoramic?44:32;
+ const ww=(width-2*side-(cols-1)*gap)/cols,hh=Math.min(compact?80:132,(bottom-top-(rows-1)*10)/rows),firstY=top+(bottom-top-(hh*rows+(rows-1)*10))/2;
+ let a='<g id="uni-'+layout+'">';
+ a+=wash(R(left,top-20,width,570-top+20,'url(#campusWall)','#967a66',4)+R(left-9,top-30,width+18,15,'#a66e64','#87645a',2)+R(compact?-82:-145,top-83,compact?164:290,64,'#e6d0ab','#9f856d',2)+P('M'+(compact?-96:-160)+' '+(top-83)+'L0 '+(top-145)+'L'+(compact?96:160)+' '+(top-83)+'Z','#9d7568','#8c655d',3)+oval(0,top-102,17,17,'#f4e7c9')+line('M0 '+(top-113)+'v11l8 4','#536c64',2)+R(left+12,top-25,width-24,8,'#d6bea0','none')+R(compact?-91:-150,top-70,compact?182:300,28,'#f0dfb9','#b69a79',2)+R(left,527,width,10,'#c3a98b','none')+R(left-10,565,width+20,9,'#c8b293','#a48a6f',2));
+ a+=T(0,top-50,'UNIVERSITY',compact?15:20);
+ a+='<text x="0" y="'+(top-34)+'" text-anchor="middle" font-family="system-ui" font-size="'+(compact?12:15)+'" font-weight="500" fill="#354c48">'+uniEscape(content.chapters[2].context)+'</text>';
  a+=wash(P('M-25 563V548Q0 526 25 548V563Z','#6a8a87','#5a7572',2)+line('M0 537V563','#d7c6a5',2));
  universityEntries.forEach((entry,i)=>{
    const row=Math.floor(i/cols),col=i%cols,items=Math.min(cols,n-row*cols),x=(col-(items-1)/2)*(ww+gap),y=firstY+row*(hh+10);
-   const label=uniLabel(entry.title,compact?17:18),labelSize=Math.min(12.7,hh*.16),dateSize=Math.min(11,hh*.14),iconScale=Math.min(1,hh/95),dateY=14,iconY=hh*.41,labelY=hh*.76-(label.lines.length-1)*labelSize*.42;
+   const labelSize=Math.min(compact?12.7:panoramic?19:16.5,hh*.16),dateSize=Math.min(compact?11:panoramic?15.5:13.5,hh*.14),maxChars=Math.max(10,Math.floor((ww-16)/(labelSize*.57))),label=uniLabel(entry.title,maxChars),iconScale=Math.min(compact?1:panoramic?1.4:1.2,hh/95),dateY=compact?14:19,iconY=hh*.40,labelY=hh*.78-(label.lines.length-1)*labelSize*.55;
    a+='<g class="mechanism uni-window" data-entry="'+i+'" role="button" tabindex="-1" aria-expanded="false" aria-controls="universityBubble" aria-label="'+uniEscape(entry.title)+'" transform="translate('+x+' '+y+')">'+
       '<rect class="window-frame" x="'+(-ww/2-4)+'" y="-3" width="'+(ww+8)+'" height="'+(hh+6)+'" rx="6" fill="#d9c4a0" stroke="#a27e65" stroke-width="2"/>'+
       '<rect class="window-pane" x="'+(-ww/2)+'" y="0" width="'+ww+'" height="'+hh+'" rx="4"/>'+
@@ -186,12 +187,12 @@ function universityBuilding(compact){
       '<rect x="'+(-ww/2-7)+'" y="'+(hh+2)+'" width="'+(ww+14)+'" height="5" rx="1" fill="#c2a78b" stroke="#a58e74" stroke-width="1"/>'+
       '</g>';
  });
- a+='<text x="0" y="'+(top-7)+'" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="600" fill="#354c48">Click a window to explore</text>';
+ a+='<text x="0" y="'+(top-7)+'" text-anchor="middle" font-family="system-ui" font-size="'+(compact?13:15)+'" font-weight="600" fill="#354c48">Click a window to explore</text>';
  return a+'</g>';
 }
 world+=paintedTree(3630,570,1.25,103);
 world+=paintedTree(4620,570,.85,117);
-world+='<g id="universityCampus">'+universityBuilding(false)+universityBuilding(true)+'</g>';
+world+='<g id="universityCampus">'+universityBuilding('panoramic')+universityBuilding('wide')+universityBuilding('compact')+'</g>';
 world+='</g>';
 world+='<g id="destination3">';
 // Graduation: courtyard platform, arches, bunting, flowers, and the cap waiting at center.
@@ -512,15 +513,18 @@ function openUniversity(el){
  positionUniversity();
 }
 function layoutUniversity(vw){
- const compact=vw<990,layout=compact?'compact':'wide';
+ const compact=vw<800,panoramic=vw>=1350,layout=compact?'compact':panoramic?'panoramic':'wide';
  const active=currentPage===2&&!traveling;
- const leftEdge=4130-vw*(380/1200)+28;
- const scale=compact?Math.min(1,(vw-30)/424):Math.min(1,(4610-leftEdge)/896);
- const center=compact?4130+vw*(.5-380/1200):Math.max(4130,leftEdge+448*scale);
+ const width=compact?424:panoramic?1440:1010;
+ const scale=Math.min(1,(vw-(compact?30:100))/width);
+ const center=4130+vw*(.5-380/1200);
  if(vw!==universityWidth){universityWidth=vw;$('universityCampus').setAttribute('transform','translate('+center+' 0) translate(0 '+(570*(1-scale))+') scale('+scale+')')}
  const changed=layout!==universityLayout;
- if(changed){closeUniversity(false);universityLayout=layout;for(const [id,hidden] of [['uni-wide',compact],['uni-compact',!compact]]){const g=$(id);g.style.display=hidden?'none':'';g.setAttribute('aria-hidden',String(hidden));g.setAttribute('visibility',hidden?'hidden':'visible')}}
+ if(changed){closeUniversity(false);universityLayout=layout;for(const id of ['uni-panoramic','uni-wide','uni-compact']){const g=$(id),hidden=id!=='uni-'+layout;g.style.display=hidden?'none':'';g.setAttribute('aria-hidden',String(hidden));g.setAttribute('visibility',hidden?'hidden':'visible')}}
  if(changed||active!==universityActive){universityActive=active;document.querySelectorAll('.uni-window').forEach(el=>el.setAttribute('tabindex',active&&el.closest('#uni-'+layout)?'0':'-1'));}
+ const depart=traveling&&currentPage===2&&destinationPage===3;
+ const campusAlpha=depart?1-ease(clamp((scrollY-pageY(2))/Math.max(1,pageY(3)-pageY(2)))/.34):currentPage>2?0:1;
+ const campus=$('universityCampus');campus.setAttribute('opacity',campusAlpha);campus.setAttribute('visibility',campusAlpha>0?'visible':'hidden');
  if(active&&selectedUniversity)positionUniversity();
 }
 document.querySelectorAll('.uni-window').forEach(el=>{
@@ -633,6 +637,7 @@ addEventListener('resize',()=>{if(!traveling)setPage(currentPage)});
 setPage(0);
 })().catch(error=>{console.error(error);const p=document.getElementById('sceneInfo');p.hidden=false;p.className='scene-info home';p.textContent='The portfolio content could not be loaded. Please refresh the page.';});
 </script></body></html>
+
 
 
 
